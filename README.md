@@ -82,6 +82,10 @@ curl http://127.0.0.1:8902/                        # 首次連線喚醒
 - 本工具不做頻率分析本身（不由雨量紀錄率定 a、b、c），參數須由使用者提供或採範例站
 - 僅綁 127.0.0.1、無登入；對外提供服務前請自行加反向代理與存取控制
 
+## Telegram 查詢與推播範例
+
+[`telegram/`](telegram/) 提供標準函式庫 Python Bot 範例：`/stations`、`/idf`、`/rational` 指令查詢、`/status` 狀態查詢與訂閱變更推播（snapshot 去重）。token 只走環境變數、chat id 白名單，詳見 [telegram/README.md](telegram/README.md)。
+
 ---
 
 ## English
@@ -145,6 +149,10 @@ The global allocator is [mimalloc](https://github.com/microsoft/mimalloc) (featu
 - The rational method suits small catchments; larger areas or hydrograph routing need unit-hydrograph or similar methods per the applicable standard
 - The tool does not perform frequency analysis itself (it does not fit a, b, c from rainfall records); parameters come from the user or the example stations
 - Binds 127.0.0.1 only with no login; add a reverse proxy and access control before exposing it
+
+## Telegram query & push example
+
+[`telegram/`](telegram/) contains a standard-library Python bot example: `/stations`, `/idf`, `/rational` queries, `/status`, plus subscription change pushes (snapshot de-duplication). Token via environment only, chat-ID allow-list; see [telegram/README.md](telegram/README.md).
 
 <!-- related-projects -->
 ## AI Agent / Skill / MCP

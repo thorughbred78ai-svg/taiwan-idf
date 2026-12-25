@@ -145,3 +145,10 @@ The global allocator is [mimalloc](https://github.com/microsoft/mimalloc) (featu
 - The rational method suits small catchments; larger areas or hydrograph routing need unit-hydrograph or similar methods per the applicable standard
 - The tool does not perform frequency analysis itself (it does not fit a, b, c from rainfall records); parameters come from the user or the example stations
 - Binds 127.0.0.1 only with no login; add a reverse proxy and access control before exposing it
+
+<!-- related-projects -->
+## 相關專案 / Related projects
+
+- 台灣水資源開放系列入口 / Taiwan Water Open Series portal: https://github.com/thorughbred78ai-svg/taiwan-water-open-series
+- 全部公開專案 / All public projects: https://github.com/thorughbred78ai-svg?tab=repositories
+- 創作者 / Creator: HHHuang（MIT License）

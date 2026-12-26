@@ -1,3 +1,19 @@
+# Taiwan IDF Tool — Design rainfall without the spreadsheet
+
+> **Pain point:** IDF curves and design hyetographs are rebuilt per project. This provides Horner IDF, alternating-block storms, rational-method peaks and climate-uplift scenarios.
+
+[English](#english) | [繁體中文](#zh-tw)
+
+**One-line install:** `git clone https://github.com/thorughbred78ai-svg/taiwan-idf && cd taiwan-idf && cargo run --release → http://127.0.0.1:8902`
+
+![screenshot](docs/screenshot.png)
+
+**Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
+
+---
+
+<a id="zh-tw"></a>
+
 # 台灣降雨頻率 / IDF 工具（taiwan-idf）
 
 [繁體中文](#繁體中文) | [English](#english)

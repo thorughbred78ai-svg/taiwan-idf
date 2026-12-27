@@ -1,6 +1,6 @@
 [package]
 name = "taiwan-idf"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "Taiwan rainfall frequency / IDF tool: Horner intensity-duration-frequency, alternating-block design hyetograph and rational-method peak flow (Rust axum)"
 license = "MIT"

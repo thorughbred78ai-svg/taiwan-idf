@@ -70,9 +70,12 @@ fmt:
     fi
     taplo_bin="$(command -v taplo || true)"
     [ -z "$taplo_bin" ] && [ -x "$HOME/.local/bin/taplo" ] && taplo_bin="$HOME/.local/bin/taplo"
-    if [ -n "$taplo_bin" ] && find . -name '*.toml' -not -path './target/*' -print -quit | grep -q .; then
-        "$taplo_bin" fmt
-        did=1
+    if [ -n "$taplo_bin" ]; then
+        mapfile -t toml_files < <(git ls-files '*.toml' 2>/dev/null || true)
+        if [ "${#toml_files[@]}" -gt 0 ]; then
+            "$taplo_bin" fmt "${toml_files[@]}"
+            did=1
+        fi
     fi
     [ "$did" -eq 1 ] || echo "fmt: no formatter available for this project; nothing to do."
 
@@ -89,10 +92,11 @@ lint:
     fi
     taplo_bin="$(command -v taplo || true)"
     [ -z "$taplo_bin" ] && [ -x "$HOME/.local/bin/taplo" ] && taplo_bin="$HOME/.local/bin/taplo"
-    if [ -n "$taplo_bin" ] && find . -name '*.toml' -not -path './target/*' -print -quit | grep -q .; then
-        "$taplo_bin" fmt --check
+    mapfile -t toml_files < <(git ls-files '*.toml' 2>/dev/null || true)
+    if [ -n "$taplo_bin" ] && [ "${#toml_files[@]}" -gt 0 ]; then
+        "$taplo_bin" fmt --check "${toml_files[@]}"
     else
-        echo "lint: taplo not installed or no TOML files; skipping TOML check."
+        echo "lint: taplo not installed or no tracked TOML files; skipping TOML check."
     fi
 
 # Audit dependencies for known vulnerabilities, when a tool is available

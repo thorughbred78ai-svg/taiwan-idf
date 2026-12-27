@@ -24,8 +24,9 @@ jobs:
         run: typos
       - name: taplo fmt --check
         run: |
-          if find . -name '*.toml' -not -path './target/*' -print -quit | grep -q .; then
-            taplo fmt --check
+          mapfile -t toml_files < <(git ls-files '*.toml')
+          if [ "${#toml_files[@]}" -gt 0 ]; then
+            taplo fmt --check "${toml_files[@]}"
           else
             echo "No TOML files; skipping taplo."
           fi

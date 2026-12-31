@@ -44,7 +44,7 @@ Rust axum 單一服務（綁 `127.0.0.1:8902`，前端內嵌 binary、無外部�
 
 | 範例站 | 來源 |
 |---|---|
-| 桃園測站、八德測站 | 桃園市政府水務局「出流管制系統操作手冊」表 2-4、表 2-5，引水利署民國 107 年「台灣地區雨量測站降雨強度—延時 Horner 公式分析」對數皮爾遜三型採用值（[手冊 PDF](https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTQxL3JlbGZpbGUvMTQ0NjYvMTA2MTY4Mi%2Flh7rmtYHnrqHliLbns7vntbHmk43kvZzmiYvlhooucGRm&n=5Ye65rWB566h5Yi257O757Wx5pON5L2c5omL5YaKLnBkZg%3D%3D)） |
+| 桃園測站、八德測站 | 水務主管機關「出流管制系統操作手冊」表 2-4、表 2-5，引水利署民國 107 年「台灣地區雨量測站降雨強度—延時 Horner 公式分析」對數皮爾遜三型採用值（[手冊 PDF](https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTQxL3JlbGZpbGUvMTQ0NjYvMTA2MTY4Mi%2Flh7rmtYHnrqHliLbns7vntbHmk43kvZzmiYvlhooucGRm&n=5Ye65rWB566h5Yi257O757Wx5pON5L2c5omL5YaKLnBkZg%3D%3D)） |
 | 埔心雨量站 | 「逕流分擔推動程序與做法」表 2（桃園航空城出流管制先期報告採用），引經濟部水利署民國 106 年 12 月「台灣地區雨量測站降雨強度-延時 Horner 公式參數分析」（[PDF](http://www.hydraulic.org.tw/upfile/post/236613524.pdf)） |
 
 方法依據：經濟部「排水計畫書洪峰流量及減洪設施量體計算方法」明定雨型以鄰近雨量站 Horner 公式設計、單位刻度 10 分鐘，迴歸係數得參考水利署最新成果報告（[法規查詢](https://law.moea.gov.tw/LawContent.aspx?id=FL084901)）；出流管制實務採集中型雨型、交替區塊法先右後左排列。

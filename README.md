@@ -20,7 +20,7 @@
 
 ## 繁體中文
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/thorughbred78ai-svg/taiwan-idf)](https://github.com/thorughbred78ai-svg/taiwan-idf/releases) [![Rust](https://img.shields.io/badge/Rust-axum-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/thorughbred78ai-svg/taiwan-idf)](https://github.com/thorughbred78ai-svg/taiwan-idf/releases) [![Rust](https://img.shields.io/badge/Rust-axum-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 
 ![主畫面截圖 Screenshot](docs/screenshot.png)
 
@@ -106,13 +106,13 @@ curl http://127.0.0.1:8902/                        # 首次連線喚醒
 
 ## English
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/thorughbred78ai-svg/taiwan-idf)](https://github.com/thorughbred78ai-svg/taiwan-idf/releases) [![Rust](https://img.shields.io/badge/Rust-axum-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/thorughbred78ai-svg/taiwan-idf)](https://github.com/thorughbred78ai-svg/taiwan-idf/releases) [![Rust](https://img.shields.io/badge/Rust-axum-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 
 ![Screenshot](docs/screenshot.png)
 
 **Quick start:** `git clone https://github.com/thorughbred78ai-svg/taiwan-idf.git && cd taiwan-idf && cargo run --release`, then open <http://127.0.0.1:8902>. Prebuilt binaries (Linux x86_64) are on [Releases](https://github.com/thorughbred78ai-svg/taiwan-idf/releases).
 
-Creator: HHHuang. License: MIT (see LICENSE).
+Creator: HHHuang. License: MIT OR Apache-2.0 (see LICENSE).
 
 A single Rust axum service (bound to `127.0.0.1:8902`, front end embedded in the binary, no external dependencies, no API key) for Taiwan design rainfall using the Horner formula `I = a / (t + b)^c` (I in mm/hr, t in minutes):
 
